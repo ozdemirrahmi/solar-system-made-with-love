@@ -99,8 +99,9 @@ test('a finger beside the globe takes the sky along, the globe looks the same; a
   expect(camera.position.distanceTo(start)).toBe(0);
 
   swipe(sky, [-40, 20]);
-  expect(starAt().x).toBeLessThan(-0.1);
-  expect(starAt().y).toBeLessThan(-0.1);
+  // The same way as with the right mouse button.
+  expect(starAt().x).toBeGreaterThan(0.1);
+  expect(starAt().y).toBeGreaterThan(0.1);
   expect(camera.position.length()).toBeCloseTo(start.length(), 6);
   close(spin.view(), seen);
 

@@ -98,8 +98,8 @@ export class GlobeSpin {
       this.pending.lon -= dx * degreesPerPixel;
       this.pending.lat += dy * degreesPerPixel;
     } else if (held.moved) {
-      this.around.lon += dx * degreesPerPixel;
-      this.around.lat += dy * degreesPerPixel;
+      this.around.lon -= dx * degreesPerPixel;
+      this.around.lat -= dy * degreesPerPixel;
     }
     held.moved = true;
     held.x = event.clientX;
@@ -148,8 +148,8 @@ export class GlobeSpin {
     this.setView(view);
   }
 
-  // The sky follows the finger: dragged to the right, the camera goes to the
-  // right around the globe and so looks farther to the left.
+  // The same way as with the right mouse button (OrbitControls): dragged to the
+  // right, the camera goes to the left around the globe and looks to the right.
   goAround(lon, lat) {
     const { camera, sphere: { center } } = this;
     this.keepFacing(() => {
