@@ -25,6 +25,20 @@ const readView = page => page.evaluate(() => {
   };
 });
 
+// The side of the body that the camera sees (degrees).
+const readSide = page => page.evaluate(() => window.__globe.spin.view());
+
+// A place on the free sky beside the body, with room to drag to the right.
+const skySpot = page => page.evaluate(() => {
+  const { canvas, spin } = window.__globe;
+  for (let y = 8; y < innerHeight; y += 8) {
+    for (let x = 8; x < innerWidth - 90; x += 8) {
+      if (document.elementFromPoint(x, y) === canvas && !spin.isOnGlobe(x, y)) return [x, y];
+    }
+  }
+  return null;
+});
+
 test('clicking a body flies there; it has the controls of the globe; closing the panel stays there', async ({ page, isMobile, hasTouch }) => {
   test.setTimeout(240_000);
   const problems = [];
@@ -66,8 +80,8 @@ test('clicking a body flies there; it has the controls of the globe; closing the
   expect(spot.x).toBeCloseTo(tall ? width / 2 : spot.left / 2, 0);
   expect(spot.y).toBeCloseTo(tall ? spot.top / 2 : height / 2, 0);
 
-  // The left button or one finger turns the body in place, the right button
-  // or two fingers look around it.
+  // The left button or a finger on it turns the body in place, the right
+  // button or a finger beside it looks around.
   const arrived = await readView(page);
   expect(arrived.shifted).toBe(true);
   const { x, y } = spot;
@@ -75,9 +89,10 @@ test('clicking a body flies there; it has the controls of the globe; closing the
   const drag = async around => {
     if (touch) {
       const send = (type, touchPoints) => client.send('Input.dispatchTouchEvent', { type, touchPoints });
-      const fingers = step => [{ x: x + step, y, id: 1 }, { x: x + step, y: y + 60, id: 2 }].slice(0, around ? 2 : 1);
-      await send('touchStart', fingers(0));
-      for (const step of [20, 40, 60, 80]) await send('touchMove', fingers(step));
+      const [left, top] = around ? await skySpot(page) : [x, y];
+      const finger = step => [{ x: left + step, y: top, id: 1 }];
+      await send('touchStart', finger(0));
+      for (const step of [20, 40, 60, 80]) await send('touchMove', finger(step));
       await send('touchEnd', []);
     } else {
       await page.mouse.move(x, y);
@@ -92,8 +107,14 @@ test('clicking a body flies there; it has the controls of the globe; closing the
   const turned = await readView(page);
   expect(turned.bodyTurned).toBeGreaterThan(8);
   expect(turned.camera).toEqual(arrived.camera);
+  const side = await readSide(page);
   await drag(true);
   await page.waitForTimeout(2_000);
+  // The finger moves only the sky: the body still shows the same side.
+  if (touch) {
+    const same = await readSide(page);
+    for (const axis of ['lon', 'lat', 'roll']) expect(same[axis], axis).toBeCloseTo(side[axis], 1);
+  }
   const moved = await readView(page);
   expect(moved.distance).toBeCloseTo(arrived.distance, 0);
   const cosine = moved.side.reduce((sum, value, axis) => sum + value * arrived.side[axis], 0);

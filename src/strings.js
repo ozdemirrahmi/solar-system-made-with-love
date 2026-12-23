@@ -2,7 +2,7 @@ export const strings = {
   title: "o benim güneş sistemim",
   gestureTip:
     "Sol tuş: Dünya'yı döndür · Sağ tuş: etrafa bak · Tekerlek: yakınlaş",
-  gestureTipTouch: "Tek parmak: döndür · İki parmak: etrafa bak",
+  gestureTipTouch: "Tek parmak: döndür · İki parmak: yakınlaş",
   webglFallback: "Bu cihazda WebGL kullanılamıyor.",
   loading: "Yükleniyor",
   provinceHint: "İl haritası için tıkla",

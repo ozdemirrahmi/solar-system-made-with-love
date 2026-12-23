@@ -20,9 +20,9 @@ Telefon, tablet ve bilgisayarda çalışır; ziyaretçinin bir şey kurması ger
 
 | | Bilgisayar | Telefon, tablet |
 |---|---|---|
-| Dünya'yı veya gezegeni döndür | Sol tuşla sürükle | Tek parmak |
-| Etrafa bak | Sağ tuşla sürükle | İki parmak |
-| Yakınlaş | Tekerlek | İki parmakla aç |
+| Dünya'yı veya gezegeni döndür | Sol tuşla sürükle | Üzerinde tek parmak |
+| Etrafa bak | Sağ tuşla sürükle | Yanında, gökyüzünde tek parmak |
+| Yakınlaş | Tekerlek | İki parmak |
 | Seç, git | Tıkla | Dokun |
 
 ## Kendi evrenini kur

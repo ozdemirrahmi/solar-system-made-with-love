@@ -42,8 +42,8 @@ const HALF_FOV_TAN = Math.tan(THREE.MathUtils.degToRad(19));
 // Clicking the Sun, the Moon or a planet: the camera flies there, and a panel
 // at the side tells more about it. Closing the panel (or Escape) stays there
 // and shows the body the way the globe is seen by default. The
-// controls are the globe's: the left button turns the body in place, the right
-// one looks around. In orbit (panel open) nothing else can be
+// controls are the globe's: the left button or a finger on it turns the body in
+// place, the right one or a finger beside it looks around. In orbit (panel open) nothing else can be
 // hovered or clicked. After leaving it everything can, as from the globe: a
 // click on the body opens the panel again, one on another body leads there, and
 // one on the Earth back to exactly the view the user left; there is no button
@@ -231,8 +231,10 @@ export class OrbitView {
     if (!this.active) return;
     if (this.there) {
       if (this.change) this.updateChange(frameSeconds);
-      this.keepClear();
-      this.solarSystem.held = this.spin.drag !== null || this.items.busy;
+      const { spin } = this;
+      if (spin.looksAround) spin.keepFacing(() => this.keepClear());
+      else this.keepClear();
+      this.solarSystem.held = spin.drag !== null || spin.looksAround || this.items.busy;
     } else {
       const opening = this.state === 'opening';
       const step = frameSeconds / this.flightSeconds;

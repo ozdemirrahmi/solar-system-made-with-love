@@ -8,14 +8,19 @@ const LEVEL_SECONDS = 0.25;
 // The drag never tips the globe over its poles.
 const MAX_LATITUDE = 88;
 const DONE_DEGREES = 0.001;
+// A press that moves no more than this (CSS px) is a tap: the sky stays where
+// it is under the finger.
+export const TAP_MAX_MOVE = 8;
 
 const { degToRad, radToDeg, clamp } = THREE.MathUtils;
 
 // The globe turns in place under the left button (or one finger), while the
 // camera, the stars and the planets stay where they are. At a planet or the
-// Moon the same drags turn that body instead (`turn`). Looking around is
-// left to OrbitControls: only the right button or two fingers. The left button
-// does nothing on the sky.
+// Moon the same drags turn that body instead (`turn`).
+// Beside it one finger takes hold of the sky: the camera goes around, and the
+// globe (or the body) keeps the side it shows. So a finger moves either the one
+// or the other; two fingers only zoom (OrbitControls). With a mouse the right
+// button looks around (OrbitControls), the left one does nothing on the sky.
 export class GlobeSpin {
   constructor(camera, root) {
     this.camera = camera;
@@ -27,6 +32,9 @@ export class GlobeSpin {
     this.bounds = null;
     this.drag = null;
     this.pending = { lon: 0, lat: 0 };
+    // The finger on the sky, and how far the camera still has to go around.
+    this.look = null;
+    this.around = { lon: 0, lat: 0 };
     this.raycaster = new THREE.Raycaster();
     this.sphere = new THREE.Sphere(new THREE.Vector3(), 1);
   }
@@ -46,25 +54,33 @@ export class GlobeSpin {
     for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) {
       canvas.addEventListener(type, event => {
         if (this.drag?.id === event.pointerId) this.drag = null;
+        if (this.look?.id === event.pointerId) this.look = null;
       }, { passive: true });
     }
     // OrbitControls does this too, but not while it is switched off.
     canvas.addEventListener('contextmenu', event => event.preventDefault());
   }
 
+  // Panning is off (globe.js), so that two fingers only zoom.
   useControls(controls) {
     this.controls = controls;
     controls.mouseButtons = { LEFT: null, MIDDLE: THREE.MOUSE.DOLLY, RIGHT: THREE.MOUSE.ROTATE };
-    controls.touches = { ONE: null, TWO: THREE.TOUCH.DOLLY_ROTATE };
+    controls.touches = { ONE: null, TWO: THREE.TOUCH.DOLLY_PAN };
   }
 
   press(event) {
     const turns = this.turnsAt(event.clientX, event.clientY);
     const button = event.button === 0 || (event.button === 2 && this.bounds !== null);
-    // A second finger ends the turn: two fingers zoom and look around.
-    this.drag = this.enabled && turns && event.isPrimary && button
+    // A second finger ends both.
+    const held = this.enabled && event.isPrimary
       ? { id: event.pointerId, x: event.clientX, y: event.clientY }
       : null;
+    this.drag = turns && button ? held : null;
+    if (event.pointerType !== 'touch') return;
+    this.look = turns ? null : held;
+    // What the finger does not hold stops gliding.
+    if (!this.drag) this.pending = { lon: 0, lat: 0 };
+    if (!this.look) this.around = { lon: 0, lat: 0 };
   }
 
   move(event) {
@@ -72,13 +88,22 @@ export class GlobeSpin {
     if (!drag && !event.buttons) {
       this.canvas.classList.toggle('on-sky', !this.turnsAt(event.clientX, event.clientY));
     }
-    if (drag?.id !== event.pointerId) return;
-    // Same drag speed as looking around.
+    const held = [drag, this.look].find(hold => hold?.id === event.pointerId);
+    if (!held) return;
+    const [dx, dy] = [event.clientX - held.x, event.clientY - held.y];
+    if (held === this.look && !held.moved && Math.hypot(dx, dy) <= TAP_MAX_MOVE) return;
+    // The same speed as looking around with the right button.
     const degreesPerPixel = 360 / this.canvas.clientHeight * this.controls.rotateSpeed;
-    this.pending.lon -= (event.clientX - drag.x) * degreesPerPixel;
-    this.pending.lat += (event.clientY - drag.y) * degreesPerPixel;
-    drag.x = event.clientX;
-    drag.y = event.clientY;
+    if (held === drag) {
+      this.pending.lon -= dx * degreesPerPixel;
+      this.pending.lat += dy * degreesPerPixel;
+    } else if (held.moved) {
+      this.around.lon += dx * degreesPerPixel;
+      this.around.lat += dy * degreesPerPixel;
+    }
+    held.moved = true;
+    held.x = event.clientX;
+    held.y = event.clientY;
   }
 
   turnsAt(clientX, clientY) {
@@ -96,21 +121,21 @@ export class GlobeSpin {
 
   stop() {
     this.drag = null;
-    this.pending.lon = 0;
-    this.pending.lat = 0;
+    this.look = null;
+    this.pending = { lon: 0, lat: 0 };
+    this.around = { lon: 0, lat: 0 };
   }
 
   // Applies the drag, and `autoDegrees` of slow rotation around the globe's
   // own axis. Runs after the controls have placed the camera.
   update(seconds, autoDegrees = 0) {
-    const { pending } = this;
-    const moving = Math.abs(pending.lon) + Math.abs(pending.lat) > DONE_DEGREES;
-    if (!this.enabled || (!this.drag && !moving && !autoDegrees)) return;
-    const view = this.view();
+    if (!this.enabled) return;
     const share = 1 - Math.exp(-seconds / EASE_SECONDS);
-    const [lon, lat] = [pending.lon * share, pending.lat * share];
-    pending.lon -= lon;
-    pending.lat -= lat;
+    if (isMoving(this.around)) this.goAround(...takeShare(this.around, share));
+    const moving = isMoving(this.pending);
+    if (!this.drag && !moving && !autoDegrees) return;
+    const view = this.view();
+    const [lon, lat] = takeShare(this.pending, share);
     view.lon += lon - autoDegrees;
     // Looking around may already have gone past the limit; never jump back.
     const limit = Math.max(MAX_LATITUDE, Math.abs(view.lat));
@@ -121,6 +146,34 @@ export class GlobeSpin {
       view.lat = clamp(view.lat, this.bounds.south, this.bounds.north);
     }
     this.setView(view);
+  }
+
+  // The sky follows the finger: dragged to the right, the camera goes to the
+  // right around the globe and so looks farther to the left.
+  goAround(lon, lat) {
+    const { camera, sphere: { center } } = this;
+    this.keepFacing(() => {
+      const arm = new THREE.Spherical().setFromVector3(camera.position.clone().sub(center));
+      arm.theta += degToRad(lon);
+      arm.phi += degToRad(lat);
+      camera.position.setFromSpherical(arm.makeSafe()).add(center);
+      camera.lookAt(center);
+      camera.updateMatrixWorld();
+    });
+  }
+
+  // `move` moves the camera; the globe goes along, so that it looks the same.
+  keepFacing(move) {
+    const before = this.camera.quaternion.clone();
+    move();
+    const turned = this.camera.quaternion.clone().multiply(before.invert());
+    this.root.quaternion.premultiply(turned).normalize();
+    this.root.updateMatrixWorld();
+  }
+
+  // The sky is held by a finger or still gliding.
+  get looksAround() {
+    return this.look !== null || isMoving(this.around);
   }
 
   // What the camera sees of the globe, in degrees: the point in the screen
@@ -156,6 +209,18 @@ export class GlobeSpin {
     this.root.quaternion.copy(this.camera.quaternion).multiply(seen.invert()).normalize();
     this.root.updateMatrixWorld();
   }
+}
+
+function isMoving({ lon, lat }) {
+  return Math.abs(lon) + Math.abs(lat) > DONE_DEGREES;
+}
+
+// Takes this share of what is left to turn.
+function takeShare(left, share) {
+  const [lon, lat] = [left.lon * share, left.lat * share];
+  left.lon -= lon;
+  left.lat -= lat;
+  return [lon, lat];
 }
 
 // East and north on the sphere at a longitude and latitude (radians), in the

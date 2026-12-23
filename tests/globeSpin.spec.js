@@ -56,7 +56,7 @@ test('looking around leaves the globe alone, and the next drag straightens it', 
   close(spin.view(), { roll: 0 });
 });
 
-test('left button and one finger only turn the globe; the right button and two fingers look around', () => {
+test('the left button only turns the globe, the right one looks around; two fingers only zoom', () => {
   const { camera, spin } = setUp();
   const { controls } = spin;
   spin.press(pointer(720, 450));
@@ -64,12 +64,55 @@ test('left button and one finger only turn the globe; the right button and two f
   spin.press(pointer(720, 450, { button: 2 }));
   expect(spin.drag).toBeNull();
   expect(controls.mouseButtons.RIGHT).toBe(THREE.MOUSE.ROTATE);
-  spin.press(pointer(760, 450, { isPrimary: false, pointerId: 2 }));
-  expect(spin.drag).toBeNull();
-  expect(controls.touches.TWO).toBe(THREE.TOUCH.DOLLY_ROTATE);
+  const finger = { pointerType: 'touch' };
+  for (const spot of [[720, 450], sunPoint(camera)]) {
+    spin.press(pointer(...spot, finger));
+    expect([spin.drag, spin.look].filter(Boolean)).toHaveLength(1);
+    spin.press(pointer(760, 450, { ...finger, isPrimary: false, pointerId: 2 }));
+    expect([spin.drag, spin.look]).toEqual([null, null]);
+  }
+  expect(controls.touches.TWO).toBe(THREE.TOUCH.DOLLY_PAN);
   spin.press(pointer(...sunPoint(camera)));
-  expect(spin.drag).toBeNull();
+  expect([spin.drag, spin.look]).toEqual([null, null]);
   expect([controls.mouseButtons.LEFT, controls.touches.ONE]).toEqual([null, null]);
+});
+
+test('a finger beside the globe takes the sky along, the globe looks the same; a finger on it moves only the globe', () => {
+  const { camera, spin } = setUp(390, 664);
+  const swipe = ([x, y], [dx, dy], frames = 300) => {
+    const finger = { pointerType: 'touch', buttons: 1 };
+    spin.press(pointer(x, y, finger));
+    for (const share of [0.25, 0.5, 0.75, 1]) spin.move(pointer(x + dx * share, y + dy * share, finger));
+    for (let frame = 0; frame < frames; frame++) spin.update(1 / 60);
+    spin.look = spin.drag = null;
+  };
+  // A star straight behind the globe, and where it is on the screen.
+  const star = camera.position.clone().negate().setLength(1e6);
+  const starAt = () => star.clone().project(camera);
+  const sky = [380, 12];
+  swipe([195, 332], [40, 30]);
+  const seen = spin.view();
+
+  // A tap that slips a little leaves the sky where it is.
+  const start = camera.position.clone();
+  swipe(sky, [-4, 4]);
+  expect(camera.position.distanceTo(start)).toBe(0);
+
+  swipe(sky, [-40, 20]);
+  expect(starAt().x).toBeLessThan(-0.1);
+  expect(starAt().y).toBeLessThan(-0.1);
+  expect(camera.position.length()).toBeCloseTo(start.length(), 6);
+  close(spin.view(), seen);
+
+  // A finger on the globe stops the sky, one on the sky stops the globe.
+  swipe(sky, [-200, 0], 3);
+  const stopped = camera.position.clone();
+  swipe([195, 332], [40, 0], 3);
+  expect(camera.position.distanceTo(stopped)).toBe(0);
+  const turned = spin.view();
+  expect(turned.lon).not.toBeCloseTo(seen.lon, 0);
+  swipe(sky, [200, 0]);
+  close(spin.view(), turned);
 });
 
 test('drags stop at the poles and at the bounds of the province map', () => {
@@ -128,8 +171,10 @@ test('the globe turns in place, the Sun stays; looking around moves the Sun', as
     await returnToEarth(page, touch);
   };
 
-  // On the sky the left button (one finger) does nothing: the Sun stays.
-  await sweep(1, -Math.min(200, width / 3), sun);
+  // On the sky the left button does nothing, and two fingers only zoom: the
+  // Sun stays.
+  if (touch) await sweep(2, -60);
+  else await sweep(1, -200, sun);
   await page.waitForTimeout(1_000);
   await expectSun();
 
@@ -152,8 +197,18 @@ test('the globe turns in place, the Sun stays; looking around moves the Sun', as
   await expect(globe).toHaveAttribute('data-province-view', 'closed', { timeout: 30_000 });
   await expectSun();
 
-  await sweep(2, -Math.min(200, width / 3));
+  // Looking around takes the Sun away. With a finger on the sky the globe
+  // looks the same all the while.
+  const globeView = () => page.evaluate(() => {
+    window.__globe.lastInteraction = Infinity;
+    return window.__globe.spin.view();
+  });
+  const seen = await globeView();
+  if (touch) await sweep(1, -Math.min(200, width / 3), sun);
+  else await sweep(2, -200);
+  if (touch) close(await globeView(), seen);
   await page.waitForTimeout(3_000);
+  if (touch) close(await globeView(), seen);
   await point(sun);
   await page.waitForTimeout(1_000);
   await expect(sunCard).toHaveCount(0);

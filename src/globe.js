@@ -5,7 +5,7 @@ import { createSkeleton, createCountryBorders } from './skeleton.js';
 import { createGlobeTexture } from './textureBuilder.js';
 import { createFlightSprites } from './flightSprites.js';
 import { CountryHover, bodyId } from './countryHover.js';
-import { GlobeSpin } from './globeSpin.js';
+import { GlobeSpin, TAP_MAX_MOVE } from './globeSpin.js';
 import { NOISE, SolarSystem, SOLAR_FAR } from './solarSystem.js';
 import { ProvinceView } from './provinceView.js';
 import { OrbitView } from './orbitView.js';
@@ -30,9 +30,8 @@ const REDUCED_WORDS_AFTER_TEXT_SECONDS = 0.3;
 const MAX_FRAME_SECONDS = 0.25;
 // Idle rotation around the globe's own axis.
 const AUTO_ROTATE_DEGREES_PER_SECOND = 1.68;
-// A pointer press that moves less than this and is released within
-// TAP_MAX_MS is a tap (selects a country with touch), not a drag.
-const TAP_MAX_MOVE = 8;
+// A pointer press that moves no more than TAP_MAX_MOVE and is released within
+// this time is a tap (selects a country with touch), not a drag.
 const TAP_MAX_MS = 350;
 
 function mulberry32(seed) {
@@ -74,8 +73,8 @@ export class Globe {
     this.scene = new THREE.Scene();
     this.scene.background = new THREE.Color('#09091f');
     this.camera = new THREE.PerspectiveCamera(38, 1, 0.1, SOLAR_FAR);
-    // The globe and everything on it: turned in place by the left button,
-    // while the camera (right button) stays.
+    // The globe and everything on it: turned in place by the left button or a
+    // finger on it, while the camera stays.
     this.root = new THREE.Group();
     this.scene.add(this.root);
     this.pointersDown = new Set();
