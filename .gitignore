@@ -1,0 +1,11 @@
+node_modules
+.dev.vars
+.wrangler
+.env.local
+
+dist
+test-results
+playwright-report
+tests/screenshots
+tests/measurements
+REVIEW.md

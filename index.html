@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="viewport-fit=cover, width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+    <meta name="theme-color" content="#09091f" />
+    <title>o benim güneş sistemim</title>
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="globe" aria-label="Etkileşimli aşk dünyası küresi"></canvas>
+      <header class="brand" aria-label="Love Globe">
+        <span class="brand-mark" aria-hidden="true">♥</span>
+        <span id="brand-title">o benim güneş sistemim</span>
+      </header>
+      <div id="gesture-tip" class="gesture-tip" role="status">
+        Sürükle: döndür · Çimdikle: yakınlaştır
+      </div>
+      <div id="intro-text" class="intro-text" aria-live="polite">
+        <svg class="intro-heart" viewBox="0 0 200 190" aria-hidden="true">
+          <defs>
+            <path
+              id="heart"
+              d="M100 168C58 138 26 110 26 74c0-24 18-42 40-42 15 0 27 8 34 21 7-13 19-21 34-21 22 0 40 18 40 42 0 36-32 64-74 94z"
+            />
+            <clipPath id="heart-clip"><use href="#heart" /></clipPath>
+            <radialGradient id="heart-fill" cx="0.34" cy="0.24" r="0.95">
+              <stop offset="0" stop-color="#ffc2cf" />
+              <stop offset="0.28" stop-color="#ff7391" />
+              <stop offset="0.68" stop-color="#e0295a" />
+              <stop offset="1" stop-color="#8a1145" />
+            </radialGradient>
+            <radialGradient id="heart-glow">
+              <stop offset="0" stop-color="#ff4d7d" stop-opacity="0.5" />
+              <stop offset="0.5" stop-color="#e0295a" stop-opacity="0.16" />
+              <stop offset="1" stop-color="#e0295a" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="heart-shine" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff" stop-opacity="0.75" />
+              <stop offset="1" stop-color="#fff" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <ellipse
+            class="intro-heart__glow"
+            cx="100"
+            cy="98"
+            rx="100"
+            ry="92"
+            fill="url(#heart-glow)"
+          />
+          <use class="intro-heart__ripple" href="#heart" />
+          <use
+            class="intro-heart__ripple intro-heart__ripple--late"
+            href="#heart"
+          />
+          <g class="intro-heart__body">
+            <use href="#heart" fill="url(#heart-fill)" />
+            <!-- The globe's grid inside the heart. -->
+            <g class="intro-heart__grid" clip-path="url(#heart-clip)">
+              <ellipse cx="100" cy="98" rx="26" ry="78" />
+              <ellipse cx="100" cy="98" rx="58" ry="78" />
+              <path
+                d="M100 20v156M20 66q80 22 160 0M20 98q80 26 160 0M20 130q80 22 160 0"
+              />
+            </g>
+            <path
+              d="M42 70c0-16 10-27 25-28 7 0 6 5 0 7-10 4-15 11-17 21-2 7-8 7-8 0z"
+              fill="url(#heart-shine)"
+            />
+          </g>
+        </svg>
+        <p class="intro-line intro-line--1"></p>
+        <!-- No name on the field: it can never end up in an address. -->
+        <form class="intro-password">
+          <input type="password" autocomplete="current-password" enterkeyhint="go" />
+          <button type="submit"><span aria-hidden="true">→</span></button>
+          <p class="intro-password__error"></p>
+        </form>
+      </div>
+      <div id="fallback" class="fallback" hidden>
+        <p>Bu cihazda WebGL kullanılamıyor.</p>
+        <img src="./fallback-map.webp" alt="Dünya aşk haritası" />
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

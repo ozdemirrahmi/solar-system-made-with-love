@@ -1,0 +1,5260 @@
+{
+  "AW": {
+    "name": "Aruba",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "pap",
+        "script": "Latn",
+        "text": "Mi stima bo",
+        "short": "Mi stima bo",
+        "weight": 0.85,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "nl",
+        "script": "Latn",
+        "text": "Ik hou van je",
+        "short": "Ik hou van je",
+        "weight": 0.15,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AF": {
+    "name": "Afghanistan",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "fa",
+        "script": "Arab",
+        "text": "دوستت دارم",
+        "short": "دوستت دارم",
+        "weight": 0.5,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ps",
+        "script": "Arab",
+        "text": "زه تا سره مينه لرم",
+        "short": "زه تا سره مينه لرم",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "uz",
+        "script": "Latn",
+        "text": "Men seni sevaman",
+        "short": "Men seni sevaman",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AO": {
+    "name": "Angola",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "pt",
+        "script": "Latn",
+        "text": "Eu te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Umbundu, Kimbundu, Kikongo"
+  },
+  "AI": {
+    "name": "Anguilla",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AX": {
+    "name": "Åland Islands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "sv",
+        "script": "Latn",
+        "text": "Jag älskar dig",
+        "short": "Jag älskar dig",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AL": {
+    "name": "Albania",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "sq",
+        "script": "Latn",
+        "text": "Të dua",
+        "short": "Të dua",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AD": {
+    "name": "Andorra",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ca",
+        "script": "Latn",
+        "text": "T’estimo",
+        "short": "T’estimo",
+        "weight": 0.706,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.294,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AE": {
+    "name": "United Arab Emirates",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AR": {
+    "name": "Argentina",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AM": {
+    "name": "Armenia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "hy",
+        "script": "Armn",
+        "text": "Ես քեզ սիրում եմ",
+        "short": "Սիրում եմ",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AS": {
+    "name": "American Samoa",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "sm",
+        "script": "Latn",
+        "text": "Ou te alofa ia te oe",
+        "short": "Ou te alofa ia te oe",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AQ": {
+    "name": "Antarctica",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.35,
+        "basis": "territory",
+        "confidence": "high"
+      },
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.25,
+        "basis": "territory",
+        "confidence": "high"
+      },
+      {
+        "code": "ru",
+        "script": "Cyrl",
+        "text": "Я тебя люблю",
+        "short": "Люблю тебя",
+        "weight": 0.2,
+        "basis": "territory",
+        "confidence": "high"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.2,
+        "basis": "territory",
+        "confidence": "high"
+      }
+    ]
+  },
+  "TF": {
+    "name": "French Southern and Antarctic Lands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "territory",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AG": {
+    "name": "Antigua and Barbuda",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AU": {
+    "name": "Australia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Aborijin dilleri (Yolŋu Matha, Pitjantjatjara vb.)"
+  },
+  "AT": {
+    "name": "Austria",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "de",
+        "script": "Latn",
+        "text": "Ich liebe dich",
+        "short": "Ich liebe dich",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "AZ": {
+    "name": "Azerbaijan",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "az",
+        "script": "Latn",
+        "text": "Səni sevirəm",
+        "short": "Səni sevirəm",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BI": {
+    "name": "Burundi",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "rn",
+        "script": "Latn",
+        "text": "Ndagukunda",
+        "short": "Ndagukunda",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "BE": {
+    "name": "Belgium",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "nl",
+        "script": "Latn",
+        "text": "Ik hou van je",
+        "short": "Ik hou van je",
+        "weight": 0.58,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.4,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "de",
+        "script": "Latn",
+        "text": "Ich liebe dich",
+        "short": "Ich liebe dich",
+        "weight": 0.02,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BJ": {
+    "name": "Benin",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "yo",
+        "script": "Latn",
+        "text": "Mo nifẹ rẹ",
+        "short": "Mo nifẹ rẹ",
+        "weight": 0.85,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.15,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Fon"
+  },
+  "BF": {
+    "name": "Burkina Faso",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.8,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      },
+      {
+        "code": "dyu",
+        "script": "Latn",
+        "text": "N b’i fɛ",
+        "short": "N b’i fɛ",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "missing_languages": "Mooré"
+  },
+  "BD": {
+    "name": "Bangladesh",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "bn",
+        "script": "Beng",
+        "text": "আমি তোমাকে ভালোবাসি",
+        "short": "ভালোবাসি",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BG": {
+    "name": "Bulgaria",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "bg",
+        "script": "Cyrl",
+        "text": "Обичам те",
+        "short": "Обичам те",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BH": {
+    "name": "Bahrain",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BS": {
+    "name": "Bahamas",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BA": {
+    "name": "Bosnia and Herzegovina",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "bs",
+        "script": "Latn",
+        "text": "Volim te",
+        "short": "Volim te",
+        "weight": 0.65,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "sr",
+        "script": "Cyrl",
+        "text": "Волим те",
+        "short": "Волим те",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "BL": {
+    "name": "Saint Barthélemy",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SH": {
+    "name": "Saint Helena, Ascension and Tristan da Cunha",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BY": {
+    "name": "Belarus",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ru",
+        "script": "Cyrl",
+        "text": "Я тебя люблю",
+        "short": "Люблю тебя",
+        "weight": 0.6,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "be",
+        "script": "Cyrl",
+        "text": "Я цябе кахаю",
+        "short": "Кахаю цябе",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "BZ": {
+    "name": "Belize",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "bzj",
+        "script": "Latn",
+        "text": "Mi lov yu",
+        "short": "Mi lov yu",
+        "weight": 0.5,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.5,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Garifuna, Maya dilleri"
+  },
+  "BM": {
+    "name": "Bermuda",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BO": {
+    "name": "Bolivia",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.55,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "qu",
+        "script": "Latn",
+        "text": "Munakuyki",
+        "short": "Munakuyki",
+        "weight": 0.28,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ay",
+        "script": "Latn",
+        "text": "Munsmawa",
+        "short": "Munsmawa",
+        "weight": 0.15,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "gn",
+        "script": "Latn",
+        "text": "Rohayhu",
+        "short": "Rohayhu",
+        "weight": 0.02,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BQ": {
+    "name": "Caribbean Netherlands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "pap",
+        "script": "Latn",
+        "text": "Mi stima bo",
+        "short": "Mi stima bo",
+        "weight": 0.6,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "nl",
+        "script": "Latn",
+        "text": "Ik hou van je",
+        "short": "Ik hou van je",
+        "weight": 0.2,
+        "basis": "official-minority",
+        "confidence": "high"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.2,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BR": {
+    "name": "Brazil",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "pt",
+        "script": "Latn",
+        "text": "Eu te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BB": {
+    "name": "Barbados",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BN": {
+    "name": "Brunei",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ms",
+        "script": "Latn",
+        "text": "Saya cintakan awak",
+        "short": "Cintakan awak",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BT": {
+    "name": "Bhutan",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "dz",
+        "script": "Tibt",
+        "text": "ངས་ཁྱེད་ལ་དགའ་པོ་ཡོད།",
+        "short": "ངས་ཁྱེད་ལ་དགའ་པོ་ཡོད།",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "BV": {
+    "name": "Bouvet Island",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "no",
+        "script": "Latn",
+        "text": "Jeg elsker deg",
+        "short": "Jeg elsker deg",
+        "weight": 1.0,
+        "basis": "territory",
+        "confidence": "high"
+      }
+    ]
+  },
+  "BW": {
+    "name": "Botswana",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "tn",
+        "script": "Latn",
+        "text": "Ke a go rata",
+        "short": "Ke a go rata",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "CF": {
+    "name": "Central African Republic",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "sg",
+        "script": "Latn",
+        "text": "Mbi ye mo",
+        "short": "Mbi ye mo",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.1,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ]
+  },
+  "CA": {
+    "name": "Canada",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.58,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.4,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "cr",
+        "script": "Latn",
+        "text": "Kisâkihitin",
+        "short": "Kisâkihitin",
+        "weight": 0.02,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "needs_human_decision": true,
+    "missing_languages": "Inuktitut (Kanada), Ojibwe"
+  },
+  "CC": {
+    "name": "Cocos (Keeling) Islands",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Cocos Malay"
+  },
+  "CH": {
+    "name": "Switzerland",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "de",
+        "script": "Latn",
+        "text": "Ich liebe dich",
+        "short": "Ich liebe dich",
+        "weight": 0.659,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.245,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "it",
+        "script": "Latn",
+        "text": "Ti amo",
+        "short": "Ti amo",
+        "weight": 0.085,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "rm",
+        "script": "Latn",
+        "text": "Jau t’am",
+        "short": "Jau t’am",
+        "weight": 0.011,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "CL": {
+    "name": "Chile",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Mapudungun"
+  },
+  "CN": {
+    "name": "China",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "zh",
+        "script": "Hans",
+        "text": "我爱你",
+        "short": "我爱你",
+        "weight": 0.75,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "wuu",
+        "script": "Hans",
+        "text": "我爱侬",
+        "short": "我爱侬",
+        "weight": 0.08,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "yue",
+        "script": "Hant",
+        "text": "我愛你",
+        "short": "我愛你",
+        "weight": 0.07,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "za",
+        "script": "Latn",
+        "text": "Gou gyaez mwngz",
+        "short": "Gou gyaez mwngz",
+        "weight": 0.04,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "ug",
+        "script": "Arab",
+        "text": "مەن سېنى ياخشى كۆرىمەن",
+        "short": "مەن سېنى ياخشى كۆرىمەن",
+        "weight": 0.03,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "bo",
+        "script": "Tibt",
+        "text": "ངས་ཁྱེད་ལ་དགའ་པོ་ཡོད།",
+        "short": "ངས་ཁྱེད་ལ་དགའ་པོ་ཡོད།",
+        "weight": 0.03,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "needs_human_decision": true,
+    "missing_languages": "Kazakh, Mongolian, Yi, Hmong vb."
+  },
+  "CI": {
+    "name": "Ivory Coast",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "dyu",
+        "script": "Latn",
+        "text": "N b’i fɛ",
+        "short": "N b’i fɛ",
+        "weight": 0.8,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.2,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Baoulé"
+  },
+  "CM": {
+    "name": "Cameroon",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "wes",
+        "script": "Latn",
+        "text": "A lɔv yu",
+        "short": "A lɔv yu",
+        "weight": 0.45,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "ff",
+        "script": "Latn",
+        "text": "Mi yiɗi ma",
+        "short": "Mi yiɗi ma",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.15,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.05,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Ewondo, Duala vb."
+  },
+  "CD": {
+    "name": "DR Congo",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "sw",
+        "script": "Latn",
+        "text": "Nakupenda",
+        "short": "Nakupenda",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ln",
+        "script": "Latn",
+        "text": "Nalingi yo",
+        "short": "Nalingi yo",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "kg",
+        "script": "Latn",
+        "text": "Nzolele nge",
+        "short": "Nzolele nge",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.1,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Tshiluba"
+  },
+  "CG": {
+    "name": "Republic of the Congo",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "ln",
+        "script": "Latn",
+        "text": "Nalingi yo",
+        "short": "Nalingi yo",
+        "weight": 0.5,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "kg",
+        "script": "Latn",
+        "text": "Nzolele nge",
+        "short": "Nzolele nge",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.15,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ]
+  },
+  "CK": {
+    "name": "Cook Islands",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "rar",
+        "script": "Latn",
+        "text": "Ka aroa au ia koe",
+        "short": "Ka aroa au ia koe",
+        "weight": 0.8,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.2,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "CO": {
+    "name": "Colombia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Wayuu, Nasa Yuwe"
+  },
+  "KM": {
+    "name": "Comoros",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.6,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      },
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 0.4,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Shikomori"
+  },
+  "CV": {
+    "name": "Cape Verde",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "kea",
+        "script": "Latn",
+        "text": "N ta stima-bu",
+        "short": "N ta stima-bu",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "pt",
+        "script": "Latn",
+        "text": "Eu te amo",
+        "short": "Te amo",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "CR": {
+    "name": "Costa Rica",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "CU": {
+    "name": "Cuba",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "CW": {
+    "name": "Curaçao",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "pap",
+        "script": "Latn",
+        "text": "Mi stima bo",
+        "short": "Mi stima bo",
+        "weight": 0.85,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "nl",
+        "script": "Latn",
+        "text": "Ik hou van je",
+        "short": "Ik hou van je",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.05,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "CX": {
+    "name": "Christmas Island",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "KY": {
+    "name": "Cayman Islands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "CY": {
+    "name": "Cyprus",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "el",
+        "script": "Grek",
+        "text": "Σ’ αγαπώ",
+        "short": "Σ’ αγαπώ",
+        "weight": 0.8,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "tr",
+        "script": "Latn",
+        "text": "Seni Seviyorum",
+        "short": "Seni Seviyorum",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "CZ": {
+    "name": "Czechia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "cs",
+        "script": "Latn",
+        "text": "Miluji tě",
+        "short": "Miluji tě",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "DE": {
+    "name": "Germany",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "de",
+        "script": "Latn",
+        "text": "Ich liebe dich",
+        "short": "Ich liebe dich",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "DJ": {
+    "name": "Djibouti",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "so",
+        "script": "Latn",
+        "text": "Waan ku jeclahay",
+        "short": "Waan ku jeclahay",
+        "weight": 0.6,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 0.3,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.1,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ]
+  },
+  "DM": {
+    "name": "Dominica",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.7,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "acf",
+        "script": "Latn",
+        "text": "Mwen renmen w",
+        "short": "Mwen renmen w",
+        "weight": 0.3,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "DK": {
+    "name": "Denmark",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "da",
+        "script": "Latn",
+        "text": "Jeg elsker dig",
+        "short": "Jeg elsker dig",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "DO": {
+    "name": "Dominican Republic",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "DZ": {
+    "name": "Algeria",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "نحبك",
+        "short": "نحبك",
+        "weight": 0.75,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "kab",
+        "script": "Latn",
+        "text": "Ḥemmleɣ-k",
+        "short": "Ḥemmleɣ-k",
+        "weight": 0.25,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "EC": {
+    "name": "Ecuador",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.93,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "qvi",
+        "script": "Latn",
+        "text": "Munani",
+        "short": "Munani",
+        "weight": 0.07,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "EG": {
+    "name": "Egypt",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "بحبك",
+        "short": "بحبك",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "ER": {
+    "name": "Eritrea",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "ti",
+        "script": "Ethi",
+        "text": "ኣፍቅረካ",
+        "short": "ኣፍቅረካ",
+        "weight": 0.8,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 0.2,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "EH": {
+    "name": "Western Sahara",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "ES": {
+    "name": "Spain",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.75,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "ca",
+        "script": "Latn",
+        "text": "T’estimo",
+        "short": "T’estimo",
+        "weight": 0.17,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "gl",
+        "script": "Latn",
+        "text": "Quérote",
+        "short": "Quérote",
+        "weight": 0.06,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "eu",
+        "script": "Latn",
+        "text": "Maite zaitut",
+        "short": "Maite zaitut",
+        "weight": 0.02,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "EE": {
+    "name": "Estonia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "et",
+        "script": "Latn",
+        "text": "Ma armastan sind",
+        "short": "Armastan sind",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "ET": {
+    "name": "Ethiopia",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "om",
+        "script": "Latn",
+        "text": "Sin jaalladha",
+        "short": "Sin jaalladha",
+        "weight": 0.471,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "am",
+        "script": "Ethi",
+        "text": "እወድሃለሁ",
+        "short": "እወድሃለሁ",
+        "weight": 0.353,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "so",
+        "script": "Latn",
+        "text": "Waan ku jeclahay",
+        "short": "Waan ku jeclahay",
+        "weight": 0.094,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ti",
+        "script": "Ethi",
+        "text": "ኣፍቅረካ",
+        "short": "ኣፍቅረካ",
+        "weight": 0.082,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "needs_human_decision": true,
+    "missing_languages": "Sidaama, Wolaytta"
+  },
+  "FI": {
+    "name": "Finland",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "fi",
+        "script": "Latn",
+        "text": "Minä rakastan sinua",
+        "short": "Rakastan sinua",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "sv",
+        "script": "Latn",
+        "text": "Jag älskar dig",
+        "short": "Jag älskar dig",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Sami"
+  },
+  "FJ": {
+    "name": "Fiji",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "fj",
+        "script": "Latn",
+        "text": "Au domoni iko",
+        "short": "Au domoni iko",
+        "weight": 0.55,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "hif",
+        "script": "Latn",
+        "text": "Mai tumse pyaar karta hoon",
+        "short": "Mai tumse pyaar karta hoon",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "FK": {
+    "name": "Falkland Islands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "FR": {
+    "name": "France",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.94,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "oc",
+        "script": "Latn",
+        "text": "T’aimi",
+        "short": "T’aimi",
+        "weight": 0.03,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "br",
+        "script": "Latn",
+        "text": "Da garout a ran",
+        "short": "Da garout a ran",
+        "weight": 0.02,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "co",
+        "script": "Latn",
+        "text": "Ti tengu caru",
+        "short": "Ti tengu caru",
+        "weight": 0.005,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "eu",
+        "script": "Latn",
+        "text": "Maite zaitut",
+        "short": "Maite zaitut",
+        "weight": 0.005,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "FO": {
+    "name": "Faroe Islands",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "fo",
+        "script": "Latn",
+        "text": "Eg elski teg",
+        "short": "Eg elski teg",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "FM": {
+    "name": "Micronesia",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Chuukese, Pohnpeian, Yapese, Kosraean"
+  },
+  "GA": {
+    "name": "Gabon",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Fang"
+  },
+  "GB": {
+    "name": "United Kingdom",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.95,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "cy",
+        "script": "Latn",
+        "text": "Dw i’n dy garu di",
+        "short": "Dw i’n dy garu di",
+        "weight": 0.03,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "gd",
+        "script": "Latn",
+        "text": "Tha gaol agam ort",
+        "short": "Tha gaol agam ort",
+        "weight": 0.02,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "GE": {
+    "name": "Georgia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ka",
+        "script": "Geor",
+        "text": "მიყვარხარ",
+        "short": "მიყვარხარ",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "GG": {
+    "name": "Guernsey",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "GH": {
+    "name": "Ghana",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "tw",
+        "script": "Latn",
+        "text": "Me dɔ wo",
+        "short": "Me dɔ wo",
+        "weight": 0.8,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ee",
+        "script": "Latn",
+        "text": "Melɔ̃ wò",
+        "short": "Melɔ̃ wò",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "GI": {
+    "name": "Gibraltar",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.7,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.3,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "GN": {
+    "name": "Guinea",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "ff",
+        "script": "Latn",
+        "text": "Mi yiɗi ma",
+        "short": "Mi yiɗi ma",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "missing_languages": "Malinke, Susu"
+  },
+  "GP": {
+    "name": "Guadeloupe",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.6,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "gcf",
+        "script": "Latn",
+        "text": "Mwen enmen w",
+        "short": "Mwen enmen w",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "GM": {
+    "name": "Gambia",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "ff",
+        "script": "Latn",
+        "text": "Mi yiɗi ma",
+        "short": "Mi yiɗi ma",
+        "weight": 0.55,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "wo",
+        "script": "Latn",
+        "text": "Dama la bëgg",
+        "short": "Dama la bëgg",
+        "weight": 0.45,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Mandinka"
+  },
+  "GW": {
+    "name": "Guinea-Bissau",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "pov",
+        "script": "Latn",
+        "text": "N gosta di bo",
+        "short": "N gosta di bo",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "pt",
+        "script": "Latn",
+        "text": "Eu te amo",
+        "short": "Te amo",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Balanta, Fula"
+  },
+  "GQ": {
+    "name": "Equatorial Guinea",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Fang"
+  },
+  "GR": {
+    "name": "Greece",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "el",
+        "script": "Grek",
+        "text": "Σ’ αγαπώ",
+        "short": "Σ’ αγαπώ",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "GD": {
+    "name": "Grenada",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "GL": {
+    "name": "Greenland",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "kl",
+        "script": "Latn",
+        "text": "Asavakkit",
+        "short": "Asavakkit",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "GT": {
+    "name": "Guatemala",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "K’iche’, Q’eqchi’ ve diğer Maya dilleri"
+  },
+  "GF": {
+    "name": "French Guiana",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "GU": {
+    "name": "Guam",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.5,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "ch",
+        "script": "Latn",
+        "text": "Hu guaiya hao",
+        "short": "Hu guaiya hao",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "GY": {
+    "name": "Guyana",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "gyn",
+        "script": "Latn",
+        "text": "Mi lov yu",
+        "short": "Mi lov yu",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Hindustani, Arawak dilleri"
+  },
+  "HK": {
+    "name": "Hong Kong",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "yue",
+        "script": "Hant",
+        "text": "我愛你",
+        "short": "我愛你",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "HM": {
+    "name": "Heard Island and McDonald Islands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "territory",
+        "confidence": "high"
+      }
+    ]
+  },
+  "HN": {
+    "name": "Honduras",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "HR": {
+    "name": "Croatia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "hr",
+        "script": "Latn",
+        "text": "Volim te",
+        "short": "Volim te",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "HT": {
+    "name": "Haiti",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ht",
+        "script": "Latn",
+        "text": "Mwen renmen w",
+        "short": "Mwen renmen w",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "HU": {
+    "name": "Hungary",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "hu",
+        "script": "Latn",
+        "text": "Szeretlek",
+        "short": "Szeretlek",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "ID": {
+    "name": "Indonesia",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "id",
+        "script": "Latn",
+        "text": "Aku cinta kamu",
+        "short": "Cinta kamu",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "jv",
+        "script": "Latn",
+        "text": "Aku tresna karo kowé",
+        "short": "Aku tresna kowé",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "su",
+        "script": "Latn",
+        "text": "Abdi bogoh ka anjeun",
+        "short": "Abdi bogoh",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "needs_human_decision": true,
+    "missing_languages": "Madurese, Minangkabau, Bugis vb."
+  },
+  "IM": {
+    "name": "Isle of Man",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.9,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "gv",
+        "script": "Latn",
+        "text": "Ta graih aym ort",
+        "short": "Ta graih aym ort",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "IN": {
+    "name": "India",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "hi",
+        "script": "Deva",
+        "text": "मैं तुमसे प्यार करता हूँ",
+        "short": "तुमसे प्यार",
+        "weight": 0.574,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "bn",
+        "script": "Beng",
+        "text": "আমি তোমাকে ভালোবাসি",
+        "short": "ভালোবাসি",
+        "weight": 0.107,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "mr",
+        "script": "Deva",
+        "text": "मी तुझ्यावर प्रेम करतो",
+        "short": "प्रेम करतो",
+        "weight": 0.093,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "te",
+        "script": "Telu",
+        "text": "నేను నిన్ను ప్రేమిస్తున్నాను",
+        "short": "ప్రేమిస్తున్నాను",
+        "weight": 0.093,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ta",
+        "script": "Taml",
+        "text": "நான் உன்னை காதலிக்கிறேன்",
+        "short": "காதலிக்கிறேன்",
+        "weight": 0.08,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "gu",
+        "script": "Gujr",
+        "text": "હું તને પ્રેમ કરું છું",
+        "short": "પ્રેમ કરું છું",
+        "weight": 0.053,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true,
+    "missing_languages": "Hindistan’ın diğer 16 resmî dili (Kannada, Malayalam, Odia, Punjabi, Urdu vb.)"
+  },
+  "IO": {
+    "name": "British Indian Ocean Territory",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "territory",
+        "confidence": "high"
+      }
+    ]
+  },
+  "IE": {
+    "name": "Ireland",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.9,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "ga",
+        "script": "Latn",
+        "text": "Tá grá agam duit",
+        "short": "Tá grá agam duit",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "IR": {
+    "name": "Iran",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "fa",
+        "script": "Arab",
+        "text": "دوستت دارم",
+        "short": "دوستت دارم",
+        "weight": 0.6,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "az",
+        "script": "Latn",
+        "text": "Səni sevirəm",
+        "short": "Səni sevirəm",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ckb",
+        "script": "Arab",
+        "text": "من تۆم خۆش دەوێت",
+        "short": "تۆم خۆش دەوێت",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "IQ": {
+    "name": "Iraq",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 0.75,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ckb",
+        "script": "Arab",
+        "text": "من تۆم خۆش دەوێت",
+        "short": "تۆم خۆش دەوێت",
+        "weight": 0.25,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "IS": {
+    "name": "Iceland",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "is",
+        "script": "Latn",
+        "text": "Ég elska þig",
+        "short": "Ég elska þig",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "IT": {
+    "name": "Italy",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "it",
+        "script": "Latn",
+        "text": "Ti amo",
+        "short": "Ti amo",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Sardinyaca, Friulian"
+  },
+  "JM": {
+    "name": "Jamaica",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "jam",
+        "script": "Latn",
+        "text": "Mi lov yu",
+        "short": "Mi lov yu",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "JE": {
+    "name": "Jersey",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "JO": {
+    "name": "Jordan",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "JP": {
+    "name": "Japan",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ja",
+        "script": "Jpan",
+        "text": "愛してる",
+        "short": "愛してる",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "KZ": {
+    "name": "Kazakhstan",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "kk",
+        "script": "Cyrl",
+        "text": "Мен сені сүйемін",
+        "short": "Мен сені сүйемін",
+        "weight": 0.7,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ru",
+        "script": "Cyrl",
+        "text": "Я тебя люблю",
+        "short": "Люблю тебя",
+        "weight": 0.2,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "uz",
+        "script": "Latn",
+        "text": "Men seni sevaman",
+        "short": "Men seni sevaman",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "KE": {
+    "name": "Kenya",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "sw",
+        "script": "Latn",
+        "text": "Nakupenda",
+        "short": "Nakupenda",
+        "weight": 0.6,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ki",
+        "script": "Latn",
+        "text": "Nĩngwendete",
+        "short": "Nĩngwendete",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "missing_languages": "Dholuo, Luhya"
+  },
+  "KG": {
+    "name": "Kyrgyzstan",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ky",
+        "script": "Cyrl",
+        "text": "Мен сени сүйөм",
+        "short": "Мен сени сүйөм",
+        "weight": 0.75,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "uz",
+        "script": "Latn",
+        "text": "Men seni sevaman",
+        "short": "Men seni sevaman",
+        "weight": 0.15,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ru",
+        "script": "Cyrl",
+        "text": "Я тебя люблю",
+        "short": "Люблю тебя",
+        "weight": 0.1,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "KH": {
+    "name": "Cambodia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "km",
+        "script": "Khmr",
+        "text": "ខ្ញុំស្រឡាញ់អ្នក",
+        "short": "ស្រឡាញ់អ្នក",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "KI": {
+    "name": "Kiribati",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "gil",
+        "script": "Latn",
+        "text": "N tangiria ngkoe",
+        "short": "N tangiria ngkoe",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "KN": {
+    "name": "Saint Kitts and Nevis",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "KR": {
+    "name": "South Korea",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ko",
+        "script": "Kore",
+        "text": "사랑해",
+        "short": "사랑해",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "XK": {
+    "name": "Kosovo",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "sq",
+        "script": "Latn",
+        "text": "Të dua",
+        "short": "Të dua",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "sr",
+        "script": "Cyrl",
+        "text": "Волим те",
+        "short": "Волим те",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "KW": {
+    "name": "Kuwait",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LA": {
+    "name": "Laos",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "lo",
+        "script": "Laoo",
+        "text": "ຂ້ອຍຮັກເຈົ້າ",
+        "short": "ຮັກເຈົ້າ",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LB": {
+    "name": "Lebanon",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LR": {
+    "name": "Liberia",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Kpelle"
+  },
+  "LY": {
+    "name": "Libya",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LC": {
+    "name": "Saint Lucia",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "acf",
+        "script": "Latn",
+        "text": "Mwen renmen w",
+        "short": "Mwen renmen w",
+        "weight": 0.6,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.4,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LI": {
+    "name": "Liechtenstein",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "de",
+        "script": "Latn",
+        "text": "Ich liebe dich",
+        "short": "Ich liebe dich",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LK": {
+    "name": "Sri Lanka",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "si",
+        "script": "Sinh",
+        "text": "මම ඔයාට ආදරෙයි",
+        "short": "ආදරෙයි",
+        "weight": 0.75,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ta",
+        "script": "Taml",
+        "text": "நான் உன்னை காதலிக்கிறேன்",
+        "short": "காதலிக்கிறேன்",
+        "weight": 0.25,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LS": {
+    "name": "Lesotho",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "st",
+        "script": "Latn",
+        "text": "Ke a u rata",
+        "short": "Ke a u rata",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LT": {
+    "name": "Lithuania",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "lt",
+        "script": "Latn",
+        "text": "Aš tave myliu",
+        "short": "Aš tave myliu",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LU": {
+    "name": "Luxembourg",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "lb",
+        "script": "Latn",
+        "text": "Ech hunn dech gär",
+        "short": "Ech hunn dech gär",
+        "weight": 0.7,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.2,
+        "basis": "official-minority",
+        "confidence": "high"
+      },
+      {
+        "code": "de",
+        "script": "Latn",
+        "text": "Ich liebe dich",
+        "short": "Ich liebe dich",
+        "weight": 0.1,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "LV": {
+    "name": "Latvia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "lv",
+        "script": "Latn",
+        "text": "Es tevi mīlu",
+        "short": "Es tevi mīlu",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MO": {
+    "name": "Macau",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "yue",
+        "script": "Hant",
+        "text": "我愛你",
+        "short": "我愛你",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MF": {
+    "name": "Saint Martin",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MA": {
+    "name": "Morocco",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "كنبغيك",
+        "short": "كنبغيك",
+        "weight": 0.65,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "zgh",
+        "script": "Latn",
+        "text": "Ḥemmleɣ-k",
+        "short": "Ḥemmleɣ-k",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "MC": {
+    "name": "Monaco",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MD": {
+    "name": "Moldova",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ro",
+        "script": "Latn",
+        "text": "Te iubesc",
+        "short": "Te iubesc",
+        "weight": 0.85,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ru",
+        "script": "Cyrl",
+        "text": "Я тебя люблю",
+        "short": "Люблю тебя",
+        "weight": 0.15,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "MG": {
+    "name": "Madagascar",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "mg",
+        "script": "Latn",
+        "text": "Tiako ianao",
+        "short": "Tiako ianao",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MV": {
+    "name": "Maldives",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "dv",
+        "script": "Thaa",
+        "text": "އަހަރެން ތިބާދެކެ ލޯބިވޭ",
+        "short": "އަހަރެން ތިބާދެކެ ލޯބިވޭ",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "MX": {
+    "name": "Mexico",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.93,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "nah",
+        "script": "Latn",
+        "text": "Nimitztlazohtla",
+        "short": "Nimitztlazohtla",
+        "weight": 0.07,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "missing_languages": "Yucatec Maya, Mixtec, Zapotec vb."
+  },
+  "MH": {
+    "name": "Marshall Islands",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "mh",
+        "script": "Latn",
+        "text": "Ij yokwe eok",
+        "short": "Ij yokwe eok",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "MK": {
+    "name": "North Macedonia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "mk",
+        "script": "Cyrl",
+        "text": "Те сакам",
+        "short": "Те сакам",
+        "weight": 0.65,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "sq",
+        "script": "Latn",
+        "text": "Të dua",
+        "short": "Të dua",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "ML": {
+    "name": "Mali",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "bm",
+        "script": "Latn",
+        "text": "N b’i fɛ",
+        "short": "N b’i fɛ",
+        "weight": 0.8,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "ff",
+        "script": "Latn",
+        "text": "Mi yiɗi ma",
+        "short": "Mi yiɗi ma",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "MT": {
+    "name": "Malta",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "mt",
+        "script": "Latn",
+        "text": "Inħobbok",
+        "short": "Inħobbok",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MM": {
+    "name": "Myanmar",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "my",
+        "script": "Mymr",
+        "text": "ငါ မင်းကို ချစ်တယ်",
+        "short": "ချစ်တယ်",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "missing_languages": "Shan, Karen, Rakhine vb."
+  },
+  "ME": {
+    "name": "Montenegro",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "cnr",
+        "script": "Latn",
+        "text": "Volim te",
+        "short": "Volim te",
+        "weight": 0.55,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "sr",
+        "script": "Cyrl",
+        "text": "Волим те",
+        "short": "Волим те",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "sq",
+        "script": "Latn",
+        "text": "Të dua",
+        "short": "Të dua",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "MN": {
+    "name": "Mongolia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "mn",
+        "script": "Cyrl",
+        "text": "Би чамд хайртай",
+        "short": "Би чамд хайртай",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MP": {
+    "name": "Northern Mariana Islands",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "ch",
+        "script": "Latn",
+        "text": "Hu guaiya hao",
+        "short": "Hu guaiya hao",
+        "weight": 0.5,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.5,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MZ": {
+    "name": "Mozambique",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "ts",
+        "script": "Latn",
+        "text": "Ndza ku rhandza",
+        "short": "Ndza ku rhandza",
+        "weight": 0.6,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "pt",
+        "script": "Latn",
+        "text": "Eu te amo",
+        "short": "Te amo",
+        "weight": 0.4,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Emakhuwa, Cisena"
+  },
+  "MR": {
+    "name": "Mauritania",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MS": {
+    "name": "Montserrat",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MQ": {
+    "name": "Martinique",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.6,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "gcf",
+        "script": "Latn",
+        "text": "Mwen enmen w",
+        "short": "Mwen enmen w",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "MU": {
+    "name": "Mauritius",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "mfe",
+        "script": "Latn",
+        "text": "Mo kontan twa",
+        "short": "Mo kontan twa",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "MW": {
+    "name": "Malawi",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ny",
+        "script": "Latn",
+        "text": "Ndimakukonda",
+        "short": "Ndimakukonda",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "MY": {
+    "name": "Malaysia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ms",
+        "script": "Latn",
+        "text": "Saya cintakan awak",
+        "short": "Cintakan awak",
+        "weight": 0.6,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "zh",
+        "script": "Hans",
+        "text": "我爱你",
+        "short": "我爱你",
+        "weight": 0.3,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ta",
+        "script": "Taml",
+        "text": "நான் உன்னை காதலிக்கிறேன்",
+        "short": "காதலிக்கிறேன்",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "YT": {
+    "name": "Mayotte",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Shimaore, Kibushi"
+  },
+  "NA": {
+    "name": "Namibia",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "af",
+        "script": "Latn",
+        "text": "Ek is lief vir jou",
+        "short": "Ek is lief vir jou",
+        "weight": 1.0,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Oshiwambo"
+  },
+  "NC": {
+    "name": "New Caledonia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Kanak dilleri"
+  },
+  "NE": {
+    "name": "Niger",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ha",
+        "script": "Latn",
+        "text": "Ina son ka",
+        "short": "Ina son ka",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Zarma"
+  },
+  "NF": {
+    "name": "Norfolk Island",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "NG": {
+    "name": "Nigeria",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "ha",
+        "script": "Latn",
+        "text": "Ina son ka",
+        "short": "Ina son ka",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "yo",
+        "script": "Latn",
+        "text": "Mo nifẹ rẹ",
+        "short": "Mo nifẹ rẹ",
+        "weight": 0.25,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "ig",
+        "script": "Latn",
+        "text": "Ahụrụ m gị n’anya",
+        "short": "Ahụrụ m gị n’anya",
+        "weight": 0.25,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "pcm",
+        "script": "Latn",
+        "text": "I dey love you",
+        "short": "I dey love you",
+        "weight": 0.15,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "NI": {
+    "name": "Nicaragua",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "NU": {
+    "name": "Niue",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Niuean"
+  },
+  "NL": {
+    "name": "Netherlands",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "nl",
+        "script": "Latn",
+        "text": "Ik hou van je",
+        "short": "Ik hou van je",
+        "weight": 0.95,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "fy",
+        "script": "Latn",
+        "text": "Ik hâld fan dy",
+        "short": "Ik hâld fan dy",
+        "weight": 0.05,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "NO": {
+    "name": "Norway",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "no",
+        "script": "Latn",
+        "text": "Jeg elsker deg",
+        "short": "Jeg elsker deg",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Kuzey Sami"
+  },
+  "NP": {
+    "name": "Nepal",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ne",
+        "script": "Deva",
+        "text": "म तिमीलाई माया गर्छु",
+        "short": "माया गर्छु",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Maithili, Bhojpuri"
+  },
+  "NR": {
+    "name": "Nauru",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Nauruan"
+  },
+  "NZ": {
+    "name": "New Zealand",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.92,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "mi",
+        "script": "Latn",
+        "text": "Kei te aroha au ki a koe",
+        "short": "Aroha au ki a koe",
+        "weight": 0.08,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "OM": {
+    "name": "Oman",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "PK": {
+    "name": "Pakistan",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "pa",
+        "script": "Arab",
+        "text": "میں تینوں پیار کردا آں",
+        "short": "میں تینوں پیار کردا آں",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "ur",
+        "script": "Arab",
+        "text": "مجھے تم سے محبت ہے",
+        "short": "تم سے محبت ہے",
+        "weight": 0.28,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ps",
+        "script": "Arab",
+        "text": "زه تا سره مينه لرم",
+        "short": "زه تا سره مينه لرم",
+        "weight": 0.18,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "sd",
+        "script": "Arab",
+        "text": "آئون توسان پيار ڪريان ٿو",
+        "short": "آئون توسان پيار ڪريان ٿو",
+        "weight": 0.14,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "needs_human_decision": true,
+    "missing_languages": "Saraiki"
+  },
+  "PA": {
+    "name": "Panama",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "PN": {
+    "name": "Pitcairn Islands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "PE": {
+    "name": "Peru",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.83,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "qu",
+        "script": "Latn",
+        "text": "Munakuyki",
+        "short": "Munakuyki",
+        "weight": 0.14,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ay",
+        "script": "Latn",
+        "text": "Munsmawa",
+        "short": "Munsmawa",
+        "weight": 0.03,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "missing_languages": "Ashaninka"
+  },
+  "PH": {
+    "name": "Philippines",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "ceb",
+        "script": "Latn",
+        "text": "Gihigugma tika",
+        "short": "Gihigugma tika",
+        "weight": 0.3,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "tl",
+        "script": "Latn",
+        "text": "Mahal kita",
+        "short": "Mahal kita",
+        "weight": 0.3,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ilo",
+        "script": "Latn",
+        "text": "Ay-ayaten ka",
+        "short": "Ay-ayaten ka",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "hil",
+        "script": "Latn",
+        "text": "Palangga ta ka",
+        "short": "Palangga ta ka",
+        "weight": 0.2,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "needs_human_decision": true,
+    "missing_languages": "Bikol, Waray, Kapampangan, Pangasinan"
+  },
+  "PW": {
+    "name": "Palau",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Palauan"
+  },
+  "PG": {
+    "name": "Papua New Guinea",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "tpi",
+        "script": "Latn",
+        "text": "Mi laikim yu",
+        "short": "Mi laikim yu",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Motu, Hiri vb."
+  },
+  "PL": {
+    "name": "Poland",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "pl",
+        "script": "Latn",
+        "text": "Kocham cię",
+        "short": "Kocham cię",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "PR": {
+    "name": "Puerto Rico",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "KP": {
+    "name": "North Korea",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ko",
+        "script": "Kore",
+        "text": "사랑해",
+        "short": "사랑해",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "PT": {
+    "name": "Portugal",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "pt",
+        "script": "Latn",
+        "text": "Eu te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "PY": {
+    "name": "Paraguay",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "gn",
+        "script": "Latn",
+        "text": "Rohayhu",
+        "short": "Rohayhu",
+        "weight": 0.6,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.4,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "PS": {
+    "name": "Palestine",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "PF": {
+    "name": "French Polynesia",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.65,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "ty",
+        "script": "Latn",
+        "text": "Ua here vau ia oe",
+        "short": "Ua here vau ia oe",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "QA": {
+    "name": "Qatar",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "RE": {
+    "name": "Réunion",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.6,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "rcf",
+        "script": "Latn",
+        "text": "Mi èm aou",
+        "short": "Mi èm aou",
+        "weight": 0.4,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "RO": {
+    "name": "Romania",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ro",
+        "script": "Latn",
+        "text": "Te iubesc",
+        "short": "Te iubesc",
+        "weight": 0.94,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "hu",
+        "script": "Latn",
+        "text": "Szeretlek",
+        "short": "Szeretlek",
+        "weight": 0.06,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "RU": {
+    "name": "Russia",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "ru",
+        "script": "Cyrl",
+        "text": "Я тебя люблю",
+        "short": "Люблю тебя",
+        "weight": 0.9,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "tt",
+        "script": "Cyrl",
+        "text": "Мин сине яратам",
+        "short": "Мин сине яратам",
+        "weight": 0.05,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "ba",
+        "script": "Cyrl",
+        "text": "Мин һине яратам",
+        "short": "Мин һине яратам",
+        "weight": 0.02,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "cv",
+        "script": "Cyrl",
+        "text": "Эпĕ сана юратӑп",
+        "short": "Эпĕ сана юратӑп",
+        "weight": 0.015,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "sah",
+        "script": "Cyrl",
+        "text": "Мин эйигин таптыыбын",
+        "short": "Мин эйигин таптыыбын",
+        "weight": 0.015,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "needs_human_decision": true,
+    "missing_languages": "Çeçence, Avarca, Osetçe, Udmurtça vb. (çeviri güvenilir değil)"
+  },
+  "RW": {
+    "name": "Rwanda",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "rw",
+        "script": "Latn",
+        "text": "Ndagukunda",
+        "short": "Ndagukunda",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SA": {
+    "name": "Saudi Arabia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SD": {
+    "name": "Sudan",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SN": {
+    "name": "Senegal",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "wo",
+        "script": "Latn",
+        "text": "Dama la bëgg",
+        "short": "Dama la bëgg",
+        "weight": 0.7,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ff",
+        "script": "Latn",
+        "text": "Mi yiɗi ma",
+        "short": "Mi yiɗi ma",
+        "weight": 0.3,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "SG": {
+    "name": "Singapore",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.45,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "zh",
+        "script": "Hans",
+        "text": "我爱你",
+        "short": "我爱你",
+        "weight": 0.35,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ms",
+        "script": "Latn",
+        "text": "Saya cintakan awak",
+        "short": "Cintakan awak",
+        "weight": 0.12,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ta",
+        "script": "Taml",
+        "text": "நான் உன்னை காதலிக்கிறேன்",
+        "short": "காதலிக்கிறேன்",
+        "weight": 0.08,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "GS": {
+    "name": "South Georgia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "territory",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SJ": {
+    "name": "Svalbard and Jan Mayen",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "no",
+        "script": "Latn",
+        "text": "Jeg elsker deg",
+        "short": "Jeg elsker deg",
+        "weight": 1.0,
+        "basis": "territory",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SB": {
+    "name": "Solomon Islands",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "pis",
+        "script": "Latn",
+        "text": "Mi lavem iu",
+        "short": "Mi lavem iu",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "SL": {
+    "name": "Sierra Leone",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "kri",
+        "script": "Latn",
+        "text": "A lɔv yu",
+        "short": "A lɔv yu",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "missing_languages": "Mende, Temne"
+  },
+  "SV": {
+    "name": "El Salvador",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SM": {
+    "name": "San Marino",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "it",
+        "script": "Latn",
+        "text": "Ti amo",
+        "short": "Ti amo",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SO": {
+    "name": "Somalia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "so",
+        "script": "Latn",
+        "text": "Waan ku jeclahay",
+        "short": "Waan ku jeclahay",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "PM": {
+    "name": "Saint Pierre and Miquelon",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "RS": {
+    "name": "Serbia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "sr",
+        "script": "Cyrl",
+        "text": "Волим те",
+        "short": "Волим те",
+        "weight": 0.95,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "hu",
+        "script": "Latn",
+        "text": "Szeretlek",
+        "short": "Szeretlek",
+        "weight": 0.05,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "SS": {
+    "name": "South Sudan",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "pga",
+        "script": "Arab",
+        "text": "بحبك",
+        "short": "بحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "needs_human_decision": true,
+    "missing_languages": "Dinka, Nuer, Bari"
+  },
+  "ST": {
+    "name": "São Tomé and Príncipe",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "pt",
+        "script": "Latn",
+        "text": "Eu te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SR": {
+    "name": "Suriname",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "srn",
+        "script": "Latn",
+        "text": "Mi lobi yu",
+        "short": "Mi lobi yu",
+        "weight": 0.5,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "nl",
+        "script": "Latn",
+        "text": "Ik hou van je",
+        "short": "Ik hou van je",
+        "weight": 0.5,
+        "basis": "official-minority",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Sarnami, Javanese"
+  },
+  "SK": {
+    "name": "Slovakia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "sk",
+        "script": "Latn",
+        "text": "Ľúbim ťa",
+        "short": "Ľúbim ťa",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "hu",
+        "script": "Latn",
+        "text": "Szeretlek",
+        "short": "Szeretlek",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SI": {
+    "name": "Slovenia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "sl",
+        "script": "Latn",
+        "text": "Ljubim te",
+        "short": "Ljubim te",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SE": {
+    "name": "Sweden",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "sv",
+        "script": "Latn",
+        "text": "Jag älskar dig",
+        "short": "Jag älskar dig",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Sami, Meänkieli"
+  },
+  "SZ": {
+    "name": "Eswatini",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "ss",
+        "script": "Latn",
+        "text": "Ngiyakutsandza",
+        "short": "Ngiyakutsandza",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "SX": {
+    "name": "Sint Maarten",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "SC": {
+    "name": "Seychelles",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "crs",
+        "script": "Latn",
+        "text": "Mon kontan ou",
+        "short": "Mon kontan ou",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "SY": {
+    "name": "Syria",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 0.9,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ku",
+        "script": "Latn",
+        "text": "Ez te hez dikim",
+        "short": "Ez te hez dikim",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "TC": {
+    "name": "Turks and Caicos Islands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "TD": {
+    "name": "Chad",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 0.85,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 0.15,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Sara"
+  },
+  "TG": {
+    "name": "Togo",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "ee",
+        "script": "Latn",
+        "text": "Melɔ̃ wò",
+        "short": "Melɔ̃ wò",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ],
+    "missing_languages": "Kabiyè"
+  },
+  "TH": {
+    "name": "Thailand",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "th",
+        "script": "Thai",
+        "text": "ฉันรักคุณ",
+        "short": "รักคุณ",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "TJ": {
+    "name": "Tajikistan",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "tg",
+        "script": "Cyrl",
+        "text": "Ман туро дӯст медорам",
+        "short": "Ман туро дӯст медорам",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "TK": {
+    "name": "Tokelau",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "tkl",
+        "script": "Latn",
+        "text": "Ou te alofa ia te koe",
+        "short": "Ou te alofa ia te koe",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "TM": {
+    "name": "Turkmenistan",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "tk",
+        "script": "Latn",
+        "text": "Men seni söýýärin",
+        "short": "Men seni söýýärin",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "TL": {
+    "name": "Timor-Leste",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "tet",
+        "script": "Latn",
+        "text": "Ha’u hadomi o",
+        "short": "Ha’u hadomi o",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "TO": {
+    "name": "Tonga",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "to",
+        "script": "Latn",
+        "text": "ʻOku ou ʻofa ʻia koe",
+        "short": "ʻOku ou ʻofa ʻia koe",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "TT": {
+    "name": "Trinidad and Tobago",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "TN": {
+    "name": "Tunisia",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "TR": {
+    "name": "Türkiye",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "tr",
+        "script": "Latn",
+        "text": "Seni Seviyorum",
+        "short": "Seni Seviyorum",
+        "weight": 0.83,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ku",
+        "script": "Latn",
+        "text": "Ez te hez dikim",
+        "short": "Ez te hez dikim",
+        "weight": 0.17,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "TV": {
+    "name": "Tuvalu",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "tvl",
+        "script": "Latn",
+        "text": "Au e alofa ki koe",
+        "short": "Au e alofa ki koe",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "low"
+      }
+    ]
+  },
+  "TW": {
+    "name": "Taiwan",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "zh-Hant",
+        "script": "Hant",
+        "text": "我愛你",
+        "short": "我愛你",
+        "weight": 0.85,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "nan",
+        "script": "Latn",
+        "text": "Guá ài lí",
+        "short": "Guá ài lí",
+        "weight": 0.15,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "TZ": {
+    "name": "Tanzania",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "sw",
+        "script": "Latn",
+        "text": "Nakupenda",
+        "short": "Nakupenda",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "UG": {
+    "name": "Uganda",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "lg",
+        "script": "Latn",
+        "text": "Nkwagala",
+        "short": "Nkwagala",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Runyankole, Ateso, Acholi"
+  },
+  "UA": {
+    "name": "Ukraine",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "uk",
+        "script": "Cyrl",
+        "text": "Я тебе кохаю",
+        "short": "Кохаю тебе",
+        "weight": 0.7,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "ru",
+        "script": "Cyrl",
+        "text": "Я тебя люблю",
+        "short": "Люблю тебя",
+        "weight": 0.3,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ],
+    "needs_human_decision": true
+  },
+  "UM": {
+    "name": "United States Minor Outlying Islands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "territory",
+        "confidence": "high"
+      }
+    ]
+  },
+  "UY": {
+    "name": "Uruguay",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "US": {
+    "name": "United States",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.8,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.17,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "nv",
+        "script": "Latn",
+        "text": "Ayóó ʼanííníshní",
+        "short": "Ayóó ʼanííníshní",
+        "weight": 0.02,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "haw",
+        "script": "Latn",
+        "text": "Aloha au iā ʻoe",
+        "short": "Aloha au iā ʻoe",
+        "weight": 0.01,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ],
+    "missing_languages": "Cherokee, Yup’ik, Dakota vb."
+  },
+  "UZ": {
+    "name": "Uzbekistan",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "uz",
+        "script": "Latn",
+        "text": "Men seni sevaman",
+        "short": "Men seni sevaman",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "VA": {
+    "name": "Vatican City",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "it",
+        "script": "Latn",
+        "text": "Ti amo",
+        "short": "Ti amo",
+        "weight": 0.7,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "la",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.3,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "VC": {
+    "name": "Saint Vincent and the Grenadines",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "VE": {
+    "name": "Venezuela",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "VG": {
+    "name": "British Virgin Islands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 1.0,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "VI": {
+    "name": "United States Virgin Islands",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.75,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "es",
+        "script": "Latn",
+        "text": "Te amo",
+        "short": "Te amo",
+        "weight": 0.25,
+        "basis": "majority-native",
+        "confidence": "high"
+      }
+    ]
+  },
+  "VN": {
+    "name": "Vietnam",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "vi",
+        "script": "Latn-Vi",
+        "text": "Anh yêu em",
+        "short": "Yêu em",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "VU": {
+    "name": "Vanuatu",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "bi",
+        "script": "Latn",
+        "text": "Mi lavem yu",
+        "short": "Mi lavem yu",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "WF": {
+    "name": "Wallis and Futuna",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "fr",
+        "script": "Latn",
+        "text": "Je t’aime",
+        "short": "Je t’aime",
+        "weight": 1.0,
+        "basis": "fallback",
+        "confidence": "low",
+        "needs_translation": true
+      }
+    ],
+    "missing_languages": "Wallisian, Futunan"
+  },
+  "WS": {
+    "name": "Samoa",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "sm",
+        "script": "Latn",
+        "text": "Ou te alofa ia te oe",
+        "short": "Ou te alofa ia te oe",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "medium"
+      }
+    ]
+  },
+  "YE": {
+    "name": "Yemen",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "ar",
+        "script": "Arab",
+        "text": "أحبك",
+        "short": "أحبك",
+        "weight": 1.0,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "ZA": {
+    "name": "South Africa",
+    "confidence": "medium",
+    "langs": [
+      {
+        "code": "zu",
+        "script": "Latn",
+        "text": "Ngiyakuthanda",
+        "short": "Ngiyakuthanda",
+        "weight": 0.27,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "xh",
+        "script": "Latn",
+        "text": "Ndiyakuthanda",
+        "short": "Ndiyakuthanda",
+        "weight": 0.18,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "af",
+        "script": "Latn",
+        "text": "Ek is lief vir jou",
+        "short": "Ek is lief vir jou",
+        "weight": 0.14,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "nso",
+        "script": "Latn",
+        "text": "Ke a go rata",
+        "short": "Ke a go rata",
+        "weight": 0.12,
+        "basis": "indigenous",
+        "confidence": "medium"
+      },
+      {
+        "code": "tn",
+        "script": "Latn",
+        "text": "Ke a go rata",
+        "short": "Ke a go rata",
+        "weight": 0.1,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "en",
+        "script": "Latn",
+        "text": "I love you",
+        "short": "Love you",
+        "weight": 0.1,
+        "basis": "majority-native",
+        "confidence": "high"
+      },
+      {
+        "code": "st",
+        "script": "Latn",
+        "text": "Ke a u rata",
+        "short": "Ke a u rata",
+        "weight": 0.09,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ],
+    "missing_languages": "Sepedi dışındaki bazı Nguni/Sotho dilleri"
+  },
+  "ZM": {
+    "name": "Zambia",
+    "confidence": "low",
+    "langs": [
+      {
+        "code": "bem",
+        "script": "Latn",
+        "text": "Ndakutemwa",
+        "short": "Ndakutemwa",
+        "weight": 0.55,
+        "basis": "indigenous",
+        "confidence": "low"
+      },
+      {
+        "code": "ny",
+        "script": "Latn",
+        "text": "Ndimakukonda",
+        "short": "Ndimakukonda",
+        "weight": 0.45,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  },
+  "ZW": {
+    "name": "Zimbabwe",
+    "confidence": "high",
+    "langs": [
+      {
+        "code": "sn",
+        "script": "Latn",
+        "text": "Ndinokuda",
+        "short": "Ndinokuda",
+        "weight": 0.78,
+        "basis": "indigenous",
+        "confidence": "high"
+      },
+      {
+        "code": "nd",
+        "script": "Latn",
+        "text": "Ngiyakuthanda",
+        "short": "Ngiyakuthanda",
+        "weight": 0.22,
+        "basis": "indigenous",
+        "confidence": "high"
+      }
+    ]
+  }
+}
