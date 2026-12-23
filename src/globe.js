@@ -417,10 +417,7 @@ export class Globe {
     this.introComplete = true;
     this.introProgress = 1;
     this.canvas.dataset.introProgress = '1.000';
-    // Finish the approach, but keep a zoom-in the user already made.
-    if (this.camera.position.length() > config.CAMERA_DISTANCE) {
-      this.setCameraDistance(config.CAMERA_DISTANCE);
-    }
+    // The camera stays where it is, also when the user has moved it meanwhile.
     // Past 1 so that the latest reveal values (up to 0.99) are fully opaque.
     this.globe.material.uniforms.uProgress.value = 1.1;
     if (this.flightSprites) this.flightSprites.material.uniforms.uProgress.value = 1.1;
